@@ -1,0 +1,15 @@
+# Bỏ qua thư mục cấu hình của Eclipse IDE
+.metadata/
+Backend_DATN/.metadata/
+*.metadata
+
+# Bỏ qua các thư mục build của Java/Spring Boot
+target/
+*.class
+*.jar
+*.war
+
+# Bỏ qua thư mục nặng của Frontend (React/Vue/Angular)
+Frontend_DATN/node_modules/
+Frontend_DATN/dist/
+.env
